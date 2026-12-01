@@ -1,0 +1,16 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: authorization-developer
+  namespace: authorization
+subjects:
+- kind: Group
+  name: authorization-developer
+  apiGroup: rbac.authorization.k8s.io
+- kind: User
+  name: authorization-developer-user
+  apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: Role
+  name: developer
+  apiGroup: rbac.authorization.k8s.io
