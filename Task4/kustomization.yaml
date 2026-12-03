@@ -1,0 +1,19 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+- accounting/role.yaml
+- accounting/rolebinding.yaml
+- authorization/role.yaml
+- authorization/rolebinding.yaml
+- cluster_role/role.yaml
+- cluster_role/rolebinding.yaml
+- customer-services/role.yaml
+- customer-services/rolebinding.yaml
+- customer-services/developer/role.yaml
+- customer-services/developer/rolebinding.yaml
+- dwh/role.yaml
+- dwh/rolebinding.yaml
+- housing-services/role.yaml
+- housing-services/rolebinding.yaml
+- housing-services/developer/role.yaml
+- housing-services/developer/rolebinding.yaml

@@ -1,0 +1,16 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: customer-services-developer
+  namespace: customer-services
+subjects:
+- kind: Group
+  name: customer-services-developer
+  apiGroup: rbac.authorization.k8s.io
+- kind: User
+  name: customer-services-developer-user
+  apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: Role
+  name: developer
+  apiGroup: rbac.authorization.k8s.io
